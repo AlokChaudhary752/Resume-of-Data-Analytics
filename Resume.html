@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Name — Resume</title>
+  <style>                
+    :root {
+      --accent: #2b6cb0;
+      --text: #1a202c;
+      --muted: #4a5568;
+      --bg: #ffffff;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: #f7fafc;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+    }
+    header {
+      padding: 28px 32px;
+      background: linear-gradient(135deg, #edf2f7, #ffffff);
+      border-bottom: 1px solid var(--border);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      color: var(--accent);
+      letter-spacing: 0.5px;
+    }
+    header p {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .contact {
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.95rem;
+    }
+    .contact a { color: var(--accent); text-decoration: none; }
+    .content { padding: 24px 32px; }
+    .section {
+      margin-bottom: 22px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section:last-child { border-bottom: none; }
+    .section h2 {
+      margin: 0 0 12px;
+      font-size: 1.15rem;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    .item { margin-bottom: 12px; }
+    .item h3 {
+      margin: 0;
+      font-size: 1.05rem;
+      color: var(--text);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 4px 0 8px;
+    }
+    ul {
+      margin: 6px 0 0 18px;
+    }
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .tag {
+      font-size: 0.85rem;
+      color: #2d3748;
+      background: #edf2f7;
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    @media (max-width: 720px) {
+      .two-col { grid-template-columns: 1fr; }
+      header h1 { font-size: 1.7rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container" role="main">
+    <header>
+      <h1>ALOK KUMAR CHAUDHARY</h1>
+      <p>DATA ANALYTICS • GORAKHPUR , UTTAR PRADESH</p>
+      <div class="contact" aria-label="Contact information">
+        <span>Email: <a href="mailto:you@example.com">you@example.com</a></span>
+        <span>Phone: +91-XXXXXXXXXX</span>
+        <span>LinkedIn: <a href="https://linkedin.com/in/yourprofile">/in/yourprofile</a></span>
+        <span>Portfolio: <a href="https://yourdomain.com">yourdomain.com</a></span>
+      </div>
+    </header>
+
+
+    <section class="content">
+      <section class="section" aria-labelledby="summary">
+        <h2 id="summary">Professional summary</h2>
+        <p>
+         Data Analytics enthusiast pursuing B.Tech in Computer Science at CSJMU Kanpur (2023–2027). Skilled in Python, SQL, Excel, and Power BI with a strong foundation in statistics and data visualization. Passionate about turning data into actionable insights to support decision-making and innovation.
+
+
+
+
+
+
+
+
+        </p>
+      </section>
+
+
+      <section class="section" aria-labelledby="skills">
+        <h2 id="skills">Skills</h2>
+        <div class="tag-list">
+          <span class="tag">Power BI</span>
+          <span class="tag">Tableau</span>
+          <span class="tag">MS Excel</span>
+          <span class="tag">Google Sheet</span>
+          <span class="tag">Python</span>
+          <span class="tag">SQL</span>
+          <span class="tag">Git</span>
+        </div>
+      </section>
+
+
+      <section class="section" aria-labelledby="experience">
+        <h2 id="experience">Experience</h2>
+
+
+        <div class="item">
+          <h3>Data Analytics </h3>
+          <div class="meta">Kanpur, UP • Jan 2022–Present</div>
+          <ul>
+            <li>Led development of responsive web apps used by 100k+ users.</li>
+            <li>Optimized performance, reducing load times by 35%.</li>
+            <li>Mentored 4 engineers and improved code review practices.</li>
+          </ul>
+        </div>
+
+
+        <div class="item">
+          </ul>
+        </div>
+      </section>
+
+
+      <section class="section two-col" aria-labelledby="education-projects">
+        <div>
+          <h2 id="education">Education</h2>
+          <div class="item">
+            <h3>B.Tech in Information Technology
+            <div class="meta">Kanpur, UP • 2023-2027</div>
+           
+            <ul>
+             
+            </ul>
+          </div>
+        </div>
+
+
+        <div>
+          <h2 id="projects">Projects</h2>
+          <div class="item">
+            <h3>Sales Data Analysis</h3>
+            <div class="meta">Power BI , Tableau , Excel </div>
+            <ul>
+              <li>- Utilized SQL, Excel, and Python (Pandas, Matplotlib) for data cleaning, aggregation, and visualization.</li>
+
+
+              <li>- Built interactive dashboards in Power BI to track product performance and seasonal demand patterns.</li>
+
+
+              <li>- Presented findings with clear visualizations, supporting data‑driven decision making.</li>
+
+
+
+
+
+
+
+
+            </ul>
+          </div>
+          <div class="item">
+         
+            </ul>
+          </div>
+        </div>        
+      </section>        
+       
+      <section class="section two-col" aria-labelledby="cert-awards">        
+        <div>        
+          <h2 id="certifications">Certifications</h2>        
+          <ul>        
+            <li>Deloitte Virtual Internship Certificate - 2024        
+            <li>NatinalBuilding Case Study Competition Certificate - 2026        
+          </ul>
+        </div>
+        <div>
+         
+        </div>
+      </section>
+
+
+      <section class="section" aria-labelledby="extras">
+        <h2 id="extras">Extras</h2>
+        <ul>
+          <li>Languages: English, Hindi</li>
+          <li>Interests: Open-source , Table Tennies , Badminton , Cricket
+        </ul>
+      </section>
+    </section>
+  </main>
+</body>
+</html>
